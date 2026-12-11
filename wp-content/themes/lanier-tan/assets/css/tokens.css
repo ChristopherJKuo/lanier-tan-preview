@@ -18,10 +18,10 @@
   --color-paper: #f5efe5; --color-paper-2: #ede5d8; --color-paper-3: #e2d6c3;
   --color-ink: #15191b; --color-ink-2: #343a3c; --color-muted: #5b5f60;
   --color-rule: #d8ccb8; --color-rule-2: #b3a084;
-  --color-teal: #043e4b; --color-teal-deep: #022c36; --color-teal-ink: #f5efe5; --color-teal-ink-2: #c3d0cf;
+  --color-teal: #043e4b; --color-teal-deep: #022c36; --color-on-dark: #f5efe5; --color-on-dark-2: #ead3cf;
   --color-crimson: #8e2036; --color-crimson-deep: #6e1729;
   --color-gold: #a6762a; --color-gold-lit: #d8b877;
-  --color-accent: var(--color-teal); --color-accent-ink: var(--color-paper); --color-focus: var(--color-crimson);
+  --color-accent: var(--color-crimson); --color-accent-ink: var(--color-paper); --color-focus: var(--color-teal);
   --color-error: #9b1c1c;
   --emboss-hi: #fffaf1; --emboss-lo: #cdbfa8;
 
