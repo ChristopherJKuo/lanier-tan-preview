@@ -1,0 +1,33 @@
+@font-face { font-family: "Cormorant Garamond"; font-style: normal; font-weight: 600; font-display: swap; src: url("../fonts/cormorant-garamond-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Cinzel"; font-style: normal; font-weight: 500; font-display: swap; src: url("../fonts/cinzel-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Hanken Grotesk"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/hanken-grotesk-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Hanken Grotesk"; font-style: normal; font-weight: 500; font-display: swap; src: url("../fonts/hanken-grotesk-latin-500-normal.woff2") format("woff2"); }
+
+:root {
+  color-scheme: light;
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1.0625rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 2rem; --text-3xl: 2.5rem;
+  --text-display: clamp(3rem, 5.2vw + 1rem, 6.25rem);
+  --text-section: clamp(2.5rem, 2.8vw + 1.25rem, 4.25rem); --text-title: clamp(1.625rem, 0.9vw + 1.2rem, 2.125rem); --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.3125rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --container: 1360px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 112px; --section-gap: 144px;
+  --z-dropdown: 100; --z-sticky-nav: 300; --z-toast: 500;
+
+  /* From the business card: cream stock, crimson and teal fields, gold foil, black ink. */
+  --color-paper: #f5efe5; --color-paper-2: #ede5d8; --color-paper-3: #e2d6c3;
+  --color-ink: #15191b; --color-ink-2: #343a3c; --color-muted: #5b5f60;
+  --color-rule: #d8ccb8; --color-rule-2: #b3a084;
+  --color-teal: #043e4b; --color-teal-deep: #022c36; --color-teal-ink: #f5efe5; --color-teal-ink-2: #c3d0cf;
+  --color-crimson: #8e2036; --color-crimson-deep: #6e1729;
+  --color-gold: #a6762a; --color-gold-lit: #d8b877;
+  --color-accent: var(--color-teal); --color-accent-ink: var(--color-paper); --color-focus: var(--color-crimson);
+  --color-error: #9b1c1c;
+  --emboss-hi: #fffaf1; --emboss-lo: #cdbfa8;
+
+  --font-display: "Cormorant Garamond", Garamond, ui-serif, Georgia, serif;
+  --font-mark: "Cinzel", "Trajan Pro", ui-serif, Georgia, serif;
+  --font-body: "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --display-weight: 600; --tracking-display: -0.005em;
+  --radius-card: 2px; --radius-pill: 2px; --rule-hair: 1px;
+}
